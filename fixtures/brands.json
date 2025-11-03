@@ -1,0 +1,30 @@
+[
+  {
+    "model": "api.brand",
+    "pk": 1,
+    "fields": {
+      "name": "UltraTech"
+    }
+  },
+  {
+    "model": "api.brand",
+    "pk": 2,
+    "fields": {
+      "name": "ACC"
+    }
+  },
+  {
+    "model": "api.brand",
+    "pk": 3,
+    "fields": {
+      "name": "Ambuja"
+    }
+  },
+  {
+    "model": "api.brand",
+    "pk": 4,
+    "fields": {
+      "name": "Birla"
+    }
+  }
+]

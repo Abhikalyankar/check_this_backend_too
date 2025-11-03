@@ -1,0 +1,44 @@
+[
+  {
+    "model": "api.professional",
+    "pk": 1,
+    "fields": {
+      "name": "Rajesh Kumar",
+      "role": "Senior Architect",
+      "rating": 4.9,
+      "hourly_rate": "2500.00",
+      "bio": "Passionate architect with over 12 years of experience.",
+      "image": "",
+      "location": "Mumbai, Maharashtra",
+      "verified": true
+    }
+  },
+  {
+    "model": "api.professional",
+    "pk": 2,
+    "fields": {
+      "name": "Priya Sharma",
+      "role": "Interior Design Specialist",
+      "rating": 4.8,
+      "hourly_rate": "1800.00",
+      "bio": "Creative interior designer with modern aesthetics.",
+      "image": "",
+      "location": "Bangalore, Karnataka",
+      "verified": true
+    }
+  },
+  {
+    "model": "api.professional",
+    "pk": 3,
+    "fields": {
+      "name": "Amit Patel",
+      "role": "Renovation Expert",
+      "rating": 4.7,
+      "hourly_rate": "2200.00",
+      "bio": "Expert in complete renovations.",
+      "image": "",
+      "location": "Delhi NCR",
+      "verified": true
+    }
+  }
+]

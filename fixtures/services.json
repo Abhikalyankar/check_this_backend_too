@@ -1,0 +1,62 @@
+[
+  {
+    "model": "api.service",
+    "pk": 1,
+    "fields": {
+      "title": "Architectural Design",
+      "category": 8,
+      "description": "Complete architectural planning and design services for residential and commercial projects",
+      "base_price": "50000.00"
+    }
+  },
+  {
+    "model": "api.service",
+    "pk": 2,
+    "fields": {
+      "title": "Interior Design & Renovation",
+      "category": 9,
+      "description": "Transform your space with contemporary interior design and renovation services",
+      "base_price": "35000.00"
+    }
+  },
+  {
+    "model": "api.service",
+    "pk": 3,
+    "fields": {
+      "title": "Construction Contractors",
+      "category": 10,
+      "description": "End-to-end construction services with experienced contractors and quality assurance",
+      "base_price": "2500.00"
+    }
+  },
+  {
+    "model": "api.service",
+    "pk": 4,
+    "fields": {
+      "title": "Electrical Services",
+      "category": 5,
+      "description": "Professional electrical installation, maintenance, and repair services",
+      "base_price": "15000.00"
+    }
+  },
+  {
+    "model": "api.service",
+    "pk": 5,
+    "fields": {
+      "title": "Plumbing Services",
+      "category": 6,
+      "description": "Complete plumbing solutions for residential and commercial properties",
+      "base_price": "12000.00"
+    }
+  },
+  {
+    "model": "api.service",
+    "pk": 6,
+    "fields": {
+      "title": "Painting Services",
+      "category": 3,
+      "description": "Expert painting services for interior and exterior walls with premium materials",
+      "base_price": "25.00"
+    }
+  }
+]

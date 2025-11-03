@@ -1,0 +1,24 @@
+[
+  {
+    "model": "api.professionalreview",
+    "pk": 1,
+    "fields": {
+      "professional": 1,
+      "client_name": "Amit Sharma",
+      "rating": 5,
+      "comment": "Exceptional work!",
+      "date_label": "Oct 2024"
+    }
+  },
+  {
+    "model": "api.professionalreview",
+    "pk": 2,
+    "fields": {
+      "professional": 2,
+      "client_name": "Neha Gupta",
+      "rating": 5,
+      "comment": "Transformed our home beautifully!",
+      "date_label": "Nov 2024"
+    }
+  }
+]

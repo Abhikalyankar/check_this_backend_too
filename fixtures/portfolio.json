@@ -1,0 +1,24 @@
+[
+  {
+    "model": "api.portfolioitem",
+    "pk": 1,
+    "fields": {
+      "professional": 1,
+      "title": "Modern Villa in Lonavala",
+      "image": "",
+      "description": "Contemporary 5BHK villa",
+      "year": "2024"
+    }
+  },
+  {
+    "model": "api.portfolioitem",
+    "pk": 2,
+    "fields": {
+      "professional": 2,
+      "title": "Minimalist Apartment",
+      "image": "",
+      "description": "Modern minimalist 3BHK",
+      "year": "2024"
+    }
+  }
+]

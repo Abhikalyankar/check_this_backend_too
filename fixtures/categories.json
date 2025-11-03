@@ -1,0 +1,101 @@
+[
+  {
+    "model": "api.category",
+    "pk": 1,
+    "fields": {
+      "slug": "cement",
+      "name": "Cement & Concrete",
+      "description": "All cement & concrete"
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 2,
+    "fields": {
+      "slug": "steel",
+      "name": "Steel & Metal",
+      "description": "Steel & metal"
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 3,
+    "fields": {
+      "slug": "paints",
+      "name": "Paints & Coatings",
+      "description": "Paints & coatings"
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 4,
+    "fields": {
+      "slug": "tiles",
+      "name": "Tiles & Flooring",
+      "description": "Tiles & flooring"
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 5,
+    "fields": {
+      "slug": "electrical",
+      "name": "Electrical",
+      "description": "Electrical components"
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 6,
+    "fields": {
+      "slug": "plumbing",
+      "name": "Plumbing",
+      "description": "Plumbing"
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 7,
+    "fields": {
+      "slug": "tools",
+      "name": "Tools & Hardware",
+      "description": "Tools & hardware"
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 8,
+    "fields": {
+      "slug": "architecture",
+      "name": "Architecture",
+      "description": "Architecture services"
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 9,
+    "fields": {
+      "slug": "interior",
+      "name": "Interior Design",
+      "description": "Interior services"
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 10,
+    "fields": {
+      "slug": "renovation",
+      "name": "Renovation",
+      "description": "Renovation"
+    }
+  },
+  {
+    "model": "api.category",
+    "pk": 11,
+    "fields": {
+      "slug": "blocks",
+      "name": "Bricks & Blocks",
+      "description": "Bricks & blocks"
+    }
+  }
+]

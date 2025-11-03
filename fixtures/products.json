@@ -1,0 +1,44 @@
+[
+  {
+    "model": "api.product",
+    "pk": 1,
+    "fields": {
+      "name": "UltraTech OPC 53 Grade Cement",
+      "category": 1,
+      "brand": 1,
+      "price": "350.00",
+      "stock": 100,
+      "rating": 4.7,
+      "image": "",
+      "featured": true
+    }
+  },
+  {
+    "model": "api.product",
+    "pk": 2,
+    "fields": {
+      "name": "ACC Concrete Mix",
+      "category": 1,
+      "brand": 2,
+      "price": "299.00",
+      "stock": 140,
+      "rating": 4.5,
+      "image": "",
+      "featured": false
+    }
+  },
+  {
+    "model": "api.product",
+    "pk": 3,
+    "fields": {
+      "name": "Ambuja PPC Cement",
+      "category": 1,
+      "brand": 3,
+      "price": "320.00",
+      "stock": 200,
+      "rating": 4.6,
+      "image": "",
+      "featured": true
+    }
+  }
+]

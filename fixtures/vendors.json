@@ -1,0 +1,29 @@
+[
+  {
+    "model": "api.vendor",
+    "pk": 1,
+    "fields": {
+      "name": "ABC Construction Supplies",
+      "rating": 4.8,
+      "location": "Mumbai"
+    }
+  },
+  {
+    "model": "api.vendor",
+    "pk": 2,
+    "fields": {
+      "name": "Premium Building Materials",
+      "rating": 4.9,
+      "location": "Delhi"
+    }
+  },
+  {
+    "model": "api.vendor",
+    "pk": 3,
+    "fields": {
+      "name": "Quality Cement Traders",
+      "rating": 4.7,
+      "location": "Bangalore"
+    }
+  }
+]
